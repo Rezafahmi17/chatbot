@@ -1,6 +1,6 @@
-# EduMate AI
+# EduMeta AI
 
-EduMate AI adalah chatbot pendamping belajar interaktif berbasis LLM yang dirancang khusus untuk mahasiswa dan calon Data Scientist. Dibangun menggunakan **Streamlit** dan didukung oleh **Google Gemini API**, EduMate AI menawarkan pengalaman belajar yang personal, cerdas, dan responsif.
+EduMeta AI adalah chatbot pendamping belajar interaktif berbasis LLM yang dirancang khusus untuk mahasiswa dan calon Data Scientist. Dibangun menggunakan **Streamlit** dan didukung oleh **Google Gemini API**, EduMeta AI menawarkan pengalaman belajar yang personal, cerdas, dan responsif.
 
 ## Fitur Utama
 
